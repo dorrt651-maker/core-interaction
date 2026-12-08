@@ -76,7 +76,7 @@ a:hover {
   color: white;
 }
 .menu {
-grid-template-columns: repeat(4, 1fr);
+grid-template-columns: repeat(5, 1fr);
 font-family: "sabbath-black", serif;
 font-weight: 800;
 font-style: normal;
